@@ -1,5 +1,13 @@
 # k8s-app — Kubernetes Deployment Demo with CI/CD
 
+## Screenshots
+
+![k8s-app manifests overview](screenshots/overview.png)
+![k8s-app overview on mobile](screenshots/mobile.png)
+
+Overview of the real manifests and pipeline in this repository. This is an infrastructure demo with no web interface of its own, so the screenshots show a summary page built from the files in the repo.
+
+
 Demo project showing how to containerize a web app, push it to Docker Hub with Jenkins, and deploy it on Kubernetes with an Ingress.
 
 ## Contents
